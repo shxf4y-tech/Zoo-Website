@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+        <div class="nav">
+        <div class="text3">
+            <h1 style="padding-left: 10px;">Wildlife Paradise</h1>
+        </div>
+        <div class="links" id="navLinks">
+                <a class="a" href="index.html">Home</a></li>
+                <a class="a" href="animals.html">Animals</a>
+                <a class="a" href="about.html">About</a>
+                <a class="a" href="tickets.html">Tickets</a>
+                <a class="a" href="timing.html">Timings</a>
+                <a class="a" href="gallery.html">Gallery</a>
+                <a class="a" href="contact.html">Contact</a>
+                <a class="a" href="faq.html">Feedback</a>
+        </div>
+         <div class="hamburger" onclick="toggleMenu()">
+        ☰
+    </div>
+    </div>
+   
+    <div class="slider">
+
+<div class="list">
+
+<div class="item">
+    <img src="https://images.pexels.com/photos/1054655/pexels-photo-1054655.jpeg?cs=srgb&dl=pexels-hsapir-1054655.jpg&fm=jpg" alt="">
+    <div class="content">
+        
+   <div class="title">Highlights</div>
+   <div class="type">Elephant</div>
+   </div>
+</div>
+
+<div class="item">
+    <img src="https://cdn.britannica.com/29/150929-050-547070A1/lion-Kenya-Masai-Mara-National-Reserve.jpg" alt="">
+    <div class="content">
+   <div class="title">Highlights</div>
+   <div class="type">Lion</div>
+    </div>
+</div>
+
+<div class="item">
+    <img src="https://images.unsplash.com/photo-1560275619-4662e36fa65c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2hhcmt8ZW58MHx8MHx8fDA%3D" alt="">
+    <div class="content">
+   <div class="title">Highlights</div>
+   <div class="type">Shark</div>
+    </div>
+</div>
+
+<div class="item">
+    <img src="https://cdn.mos.cms.futurecdn.net/mEuBJTDhXuTfSKdLefzSKg.jpg" alt="">
+    <div class="content">
+   <div class="title">Highlights</div>
+   <div class="type">Giraffe</div>
+    </div>
+</div>
+
+
+</div>
+
+<div class="thumbnail">
+
+<div class="item">
+    <img class="thumbImg" src="https://cdn.mos.cms.futurecdn.net/mEuBJTDhXuTfSKdLefzSKg.jpg" alt="">
+</div>
+<div class="item">
+    <img class="thumbImg" src="https://images.unsplash.com/photo-1560275619-4662e36fa65c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2hhcmt8ZW58MHx8MHx8fDA%3D" alt="">
+</div>
+<div class="item">
+    <img class="thumbImg" src="https://cdn.britannica.com/29/150929-050-547070A1/lion-Kenya-Masai-Mara-National-Reserve.jpg" alt="">
+</div>
+<div class="item">
+    <img class="thumbImg" src="https://images.pexels.com/photos/1054655/pexels-photo-1054655.jpeg?cs=srgb&dl=pexels-hsapir-1054655.jpg&fm=jpg" alt="">
+</div>
+
+</div>
+
+<div class="nextprev">
+<button class="prev"><</button>
+<button class="next">></button>
+</div>
+
+</div>
+
+      <div class="h1">
+            <h1  id="h4" style="font-size: 60px;">Our Animals</h1>
+        </div>
+
+            <div class="h5">
+            <h1>Categories</h1>
+        </div>
+        <div class="buttons">
+            <button style="margin-left: 50px;" class="cat-btns" data-filter="all">All</button>
+            <button class="cat-btns" data-filter="land">Land Animals</button>
+            <button class="cat-btns" data-filter="sea">Sea Animals</button>
+            <button class="cat-btns" data-filter="birds">Birds</button>
+            <button class="cat-btns" data-filter="reptiles">Reptiles</button>
+        </div>
+         <div class="animals">
+        <div class="types" data-category="land" onclick="location.href='animal-details/lion.html';">
+            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bGlvbnxlbnwwfHwwfHx8MA%3D%3D" alt="">
+            <h1> Lion</h1>
+            <p>A powerful wild animal known as the king of the jungle. Lives in groups and hunts for food. <br>
+                <span>(Click for more info)</span>
+            </p>
+        </div>
+        <div class="types" data-category="land"  onclick="location.href='animal-details/elephant.html';">
+             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1AKF7LelsXtbK8YAYYdiPrDMZdFd74ZTgkQ&s" alt="">
+             <h1> Elephant</h1>
+             <p>The largest land animal, known for its long trunk and strong body.
+                 <br>
+                <span>(Click for more info)</span>             </p>
+        </div>
+        <div class="types" data-category="land"  onclick="location.href='animal-details/zebra.html';">
+             <img src="https://plus.unsplash.com/premium_photo-1661849793437-70a6f9564372?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8emVicmF8ZW58MHx8MHx8fDA%3D" alt="">
+             <h1> Zebra</h1>
+             <p>A herbivore with black-and-white stripes. Lives in herds for protection.
+                 <br>
+                <span>(Click for more info)</span>             </p>
+        </div>
+         <div class="types" data-category="land"  onclick="location.href='animal-details/giraffe.html';">
+             <img src="https://plus.unsplash.com/premium_photo-1661813434310-98cca4c9135e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Z2lyYWZmZXxlbnwwfHwwfHx8MA%3D%3D" alt="">
+             <h1> Giraffe</h1>
+             <p>The tallest land animal, known for its long neck. Feeds on leaves from tall trees.
+                 <br>
+                <span>(Click for more info)</span></p>
+        </div>
+           <div class="types" data-category="sea"  onclick="location.href='animal-details/turtle.html';">
+            <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2VhJTIwdHVydGxlfGVufDB8fDB8fHww" alt="">
+             <h1> Sea Turtle</h1>
+             <p>A slow-moving sea animal with a hard shell. Lives long and feeds on plants and jellyfish.
+                 <br>
+                <span>(Click for more info)</span>             </p>
+        </div>
+        <div class="types" data-category="sea"  onclick="location.href='animal-details/whale.html';">
+             <img src="https://thumbs.dreamstime.com/b/majestic-humpback-whale-swimming-sunrays-underwater-humpback-whale-swimming-gracefully-sunrays-deep-blue-341402479.jpg" alt="">
+               <h1> Whale</h1>
+             <p>The largest sea animal, known for its massive size. Breathes air and lives in oceans.
+                 <br>
+                <span>(Click for more info)</span>             </p>
+        </div>
+        <div class="types" data-category="sea"  onclick="location.href='animal-details/dolphin.html';">
+             <img src="https://images.pexels.com/photos/225869/pexels-photo-225869.jpeg?cs=srgb&dl=pexels-hamid-elbaz-62178-225869.jpg&fm=jpg" alt="">
+             <h1> Dolphin</h1>
+             <p>An intelligent sea animal that breathes air and lives in water.
+                 <br>
+                <span>(Click for more info)</span>
+             </p>
+        </div>
+         <div class="types" data-category="sea"  onclick="location.href='animal-details/shark.html';">
+             <img src="https://plus.unsplash.com/premium_photo-1725408119883-75a8281dd95b?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2hhcmt8ZW58MHx8MHx8fDA%3D" alt="">
+             <h1> Shark</h1>
+             <p>A fast-swimming predator with sharp teeth found in deep waters.
+                 <br>
+                <span>(Click for more info)</span>
+             </p>
+        </div>
+        <div class="types" data-category="reptiles"  onclick="location.href='animal-details/snake.html';">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8PobUHZUnu2jtCrHDpm9Ay-8AFQwJYXuv5w&s" alt="">
+            <h1> Snake</h1>
+            <p>A cold-blooded animal with a long body that swallows prey whole.
+                 <br>
+                <span>(Click for more info)</span>
+            </p>
+        </div>
+        <div class="types" data-category="reptiles"  onclick="location.href='animal-details/crocodile.html';">
+             <img src="https://media.istockphoto.com/id/162999399/photo/crocodile.jpg?s=612x612&w=0&k=20&c=HOXcHWv2eiStX-S6-GXrsH3pvA4sQwZ96UuUyMMF8S8=" alt="">
+             <h1> Crocodile</h1>
+             <p>A strong reptile with tough skin and powerful jaws.
+                 <br>
+                <span>(Click for more info)</span>
+             </p>
+        </div>
+        <div class="types" data-category="reptiles"  onclick="location.href='animal-details/lizard.html';">
+             <img src="https://images.unsplash.com/photo-1542750622-cdca53b46d5f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGxpemFyZHxlbnwwfHwwfHx8MA%3D%3D" alt="">
+             <h1> Lizard</h1>
+             <p>A small reptile with scaly skin. Can move quickly and bask in the sun.
+                 <br>
+                <span>(Click for more info)</span>
+             </p>
+        </div>
+         <div class="types" data-category="reptiles"  onclick="location.href='animal-details/tortoise.html';">
+             <img src="https://images.unsplash.com/photo-1531413260055-c474aa3ee74d?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8dG9ydG9pc2V8ZW58MHx8MHx8fDA%3D" alt="">
+             <h1> Tortoise</h1>
+             <p>A land-dwelling reptile with a hard shell. Moves slowly and lives very long.
+                 <br>
+                <span>(Click for more info)</span>
+             </p>
+        </div>
+         <div class="types" data-category="birds"  onclick="location.href='animal-details/eagle.html';">
+            <img src="https://images.unsplash.com/photo-1628703117067-fb7c9c20946e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZWFnbGVzfGVufDB8fDB8fHww" alt="">
+            <h1> Eagle</h1>
+            <p>A powerful bird with sharp eyesight. Hunts small animals from the sky.
+                 <br>
+                <span>(Click for more info)</span>
+            </p>
+        </div>
+        <div class="types" data-category="birds"  onclick="location.href='animal-details/swan.html';">
+             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIOuBFKzwXFKLtqelyT_-IsFkKSeb0Q6JCow&s" alt="">
+             <h1> Swan</h1>
+             <p>A large water bird with white feathers. Known for its graceful movement.
+                 <br>
+                <span>(Click for more info)</span>
+             </p>
+        </div>
+        <div class="types" data-category="birds"  onclick="location.href='animal-details/parrot.html';">
+             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkw1ZFdmw5rqnU3J89ink2umT7YcPdeEW5tw&s" alt="">
+             <h1> Parrot</h1>
+             <p>A colorful bird known for its intelligence and sound mimicry.
+                 <br>
+                <span>(Click for more info)</span>
+             </p>
+        </div>
+         <div class="types" data-category="birds"  onclick="location.href='animal-details/owl.html';">
+             <img src="https://cdn.download.ams.birds.cornell.edu/api/v2/asset/297388681/1200" alt="">
+             <h1> Owl</h1>
+             <p>A night-hunting bird with excellent vision and silent flight.
+                 <br>
+                <span>(Click for more info)</span>
+                
+             </p>
+             
+        </div>
+     </div>
+    </div>
+
+    <div class="abtAnimalsCont">
+        <div class="abtAnimals">
+             <h2>About Our Animals</h2>
+    <p>
+      • Our animals are housed in large, thoughtfully designed enclosures
+that closely reflect their natural environments and climates    .
+    </p>
+
+    <p>
+        • A dedicated team of veterinarians and animal care experts
+provides routine health checkups, medical care, and monitoring.
+    </p>
+      <p>
+       • Each species receives a carefully planned and balanced diet
+tailored to its nutritional needs, feeding habits, and lifestyle.</p>
+
+    <p>• Daily enrichment activities are introduced to stimulate curiosity
+encourage physical activity, and reduce stress in animals.</p>
+
+    <p>• Wildlife Paradise actively supports conservation efforts
+by educating visitors about biodiversity and endangered species,
+inspiring respect.</p>
+        </div>
+    </div>
+    
+    
+    
+      <footer>
+        <div class="footer">
+            <div class="footer-divs">
+                <h1> Wildlife Paradise</h1>
+                <p>A safe haven for wildlife and a place where nature, learning, and adventure come together for all ages.</p>
+            </div>
+            <div class="footer-divs">
+                <h3>Quick Links</h3>
+                <a href="about.html">About</a><br>
+                <a href="contact.html">Contact</a><br>
+                <a href="animals.html">Animals</a><br>
+                <a href="faq.html">FAQ</a>
+            </div>
+            <div class="footer-divs">
+                <h3>Visit Us</h3>
+                <p> Wildlife Road, Green Valley</p>
+                <p> 9:00 AM – 6:00 PM</p>
+                <p> +92 1997 787453</p>
+            </div>
+            <div class="footer-divs">
+                <h3>Follow Us</h3>
+                <h3>📘🐦📸</h3>
+            </div>
+        </div>
+      </footer>
+
+      <script src="index.js"></script>
+</body>
+</html>
